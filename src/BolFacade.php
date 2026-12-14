@@ -20,6 +20,8 @@ use Exewen\Bol\Contract\BolInterface;
  * @method static array updateOffer(string $offerId, array $data, array $header = [])
  * @method static array getCatalogProduct(string $ean, array $header = [])
  * @method static array getProductPlacement(string $ean, array $header = [])
+ * @method static array getInvoiceRequests(array $params = [], array $header = [])
+ * @method static array uploadInvoice(string $shipmentId, $data, array $header = [])
  */
 class BolFacade extends Facade
 {

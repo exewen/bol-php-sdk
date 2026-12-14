@@ -104,4 +104,14 @@ class Bol implements BolInterface
         return json_decode($this->productsService->getProductPlacement($ean, $header), true);
     }
 
+    public function getInvoiceRequests(array $params = [], array $header = [])
+    {
+        return json_decode($this->invoicesService->getInvoiceRequests($params, $header), true);
+    }
+
+    public function uploadInvoice(string $shipmentId, $data, array $header = [])
+    {
+        return json_decode($this->invoicesService->uploadInvoice($shipmentId, $data, $header), true);
+    }
+
 }

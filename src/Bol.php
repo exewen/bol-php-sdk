@@ -28,13 +28,19 @@ class Bol implements BolInterface
 
     private $productsService;
 
+    /**
+     * @var InvoicesService
+     */
+    private $invoicesService;
+
     public function __construct(
         ConfigInterface      $config,
         AuthService          $authService,
         OrdersService        $ordersService,
         ShippingsService     $shippingsService,
         OffersService        $offersService,
-        ProductsService      $productsService
+        ProductsService      $productsService,
+        InvoicesService      $invoicesService
     )
     {
         $this->config           = $config;
@@ -43,6 +49,7 @@ class Bol implements BolInterface
         $this->shippingsService = $shippingsService;
         $this->offersService    = $offersService;
         $this->productsService  = $productsService;
+        $this->invoicesService  = $invoicesService;
     }
 
     public function setAccessToken(string $accessToken, string $channel = BolEnum::CHANNEL_API)

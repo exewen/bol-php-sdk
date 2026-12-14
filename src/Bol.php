@@ -12,6 +12,7 @@ use Exewen\Bol\Services\OrdersService;
 use Exewen\Bol\Services\ShippingsService;
 use Exewen\Bol\Services\OffersService;
 use Exewen\Bol\Services\ProductsService;
+use Exewen\Bol\Services\InvoicesService;
 use Exewen\Config\Contract\ConfigInterface;
 
 class Bol implements BolInterface
